@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin — potential.eyes 스토리텔러 어드민</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@300;400;500&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/editorial.css">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body class="admin-body">
+
+  <!-- ══ ADMIN TOP BAR ══ -->
+  <header class="admin-topbar">
+    <div class="admin-topbar-inner">
+      <div class="atb-left">
+        <img src="images/logo.png" alt="potential.eyes" class="atb-logo">
+        <span class="atb-tag">STORYTELLER ADMIN</span>
+      </div>
+      <div class="atb-right">
+        <button class="atb-btn" id="previewBtn">← 웹사이트 미리보기</button>
+        <div class="atb-user">◎ storyteller</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ══ ADMIN LAYOUT ══ -->
+  <div class="admin-layout">
+
+    <!-- Sidebar -->
+    <aside class="admin-sidebar">
+      <nav class="admin-nav">
+        <a href="#" class="anav-item anav-item--active" data-tab="drafts">
+          <span class="anav-icon">◈</span> 고객 초안 관리
+        </a>
+        <a href="#" class="anav-item" data-tab="stories">
+          <span class="anav-icon">◈</span> 스토리 작성·게재
+        </a>
+        <a href="#" class="anav-item" data-tab="pilots">
+          <span class="anav-icon">◈</span> 파일럿 관리
+        </a>
+        <a href="#" class="anav-item" data-tab="members">
+          <span class="anav-icon">◈</span> 멤버십 신청 관리
+        </a>
+        <div class="anav-divider"></div>
+        <a href="index.html" class="anav-item anav-item--back">
+          <span class="anav-icon">←</span> 메인 사이트
+        </a>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="admin-main">
+
+      <!-- ── TAB: 고객 초안 관리 ── -->
+      <div class="admin-tab" id="tab-drafts">
+        <div class="admin-tab-header">
+          <h1 class="admin-tab-title">고객 초안 관리</h1>
+          <p class="admin-tab-sub">고객이 입력한 파일럿 초안을 검토하고 정식 스토리로 발전시킵니다.</p>
+        </div>
+
+        <div class="admin-filter-bar">
+          <button class="adm-filter adm-filter--active" data-filter="all">전체</button>
+          <button class="adm-filter" data-filter="pending">검토 대기</button>
+          <button class="adm-filter" data-filter="in_review">검토 중</button>
+          <button class="adm-filter" data-filter="published">게재 완료</button>
+        </div>
+
+        <div class="admin-table-wrap">
+          <table class="admin-table" id="draftsTable">
+            <thead>
+              <tr>
+                <th>제출일</th>
+                <th>도메인</th>
+                <th>가능성 확신 (요약)</th>
+                <th>연락처</th>
+                <th>상태</th>
+                <th>액션</th>
+              </tr>
+            </thead>
+            <tbody id="draftsBody">
+              <tr class="admin-loading-row"><td colspan="6">데이터를 불러오는 중…</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- ── TAB: 스토리 작성·게재 ── -->
+      <div class="admin-tab" id="tab-stories" style="display:none">
+        <div class="admin-tab-header">
+          <h1 class="admin-tab-title">스토리 작성 & 게재</h1>
+          <p class="admin-tab-sub">스토리텔러가 고객 초안을 바탕으로 정식 스토리를 작성하고 웹사이트에 게재합니다.</p>
+          <button class="btn-launch btn-launch--sm" id="newStoryBtn">+ 새 스토리 작성</button>
+        </div>
+
+        <!-- Story List -->
+        <div class="admin-story-list" id="storyList">
+          <div class="admin-loading-row">스토리를 불러오는 중…</div>
+        </div>
+      </div>
+
+      <!-- ── TAB: 파일럿 관리 ── -->
+      <div class="admin-tab" id="tab-pilots" style="display:none">
+        <div class="admin-tab-header">
+          <h1 class="admin-tab-title">파일럿 관리</h1>
+          <p class="admin-tab-sub">고객 파일럿 초안을 검토하고 공식 파일럿으로 등록합니다.</p>
+          <button class="btn-launch btn-launch--sm" id="newPilotBtn">+ 새 파일럿 등록</button>
+        </div>
+        <div class="admin-table-wrap">
+          <table class="admin-table" id="pilotsTable">
+            <thead>
+              <tr>
+                <th>제출일</th>
+                <th>제목</th>
+                <th>도메인</th>
+                <th>상태</th>
+                <th>반응</th>
+                <th>액션</th>
+              </tr>
+            </thead>
+            <tbody id="pilotsBody">
+              <tr class="admin-loading-row"><td colspan="6">데이터를 불러오는 중…</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- ── TAB: 멤버십 신청 관리 ── -->
+      <div class="admin-tab" id="tab-members" style="display:none">
+        <div class="admin-tab-header">
+          <h1 class="admin-tab-title">멤버십 신청 관리</h1>
+          <p class="admin-tab-sub">가반사 멤버십 신청자를 검토하고 승인합니다.</p>
+        </div>
+        <div class="admin-filter-bar">
+          <button class="adm-filter adm-filter--active" data-filter="all">전체</button>
+          <button class="adm-filter" data-filter="pending">승인 대기</button>
+          <button class="adm-filter" data-filter="approved">승인 완료</button>
+          <button class="adm-filter" data-filter="rejected">반려</button>
+        </div>
+        <div class="admin-table-wrap">
+          <table class="admin-table" id="membersTable">
+            <thead>
+              <tr>
+                <th>신청일</th>
+                <th>이름</th>
+                <th>이메일</th>
+                <th>역할</th>
+                <th>플랜</th>
+                <th>상태</th>
+                <th>액션</th>
+              </tr>
+            </thead>
+            <tbody id="membersBody">
+              <tr class="admin-loading-row"><td colspan="7">데이터를 불러오는 중…</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    </main>
+  </div><!-- /admin-layout -->
+
+  <!-- ══ STORY EDITOR MODAL ══ -->
+  <div class="modal-overlay" id="storyEditorModal" role="dialog" aria-modal="true">
+    <div class="modal-paper modal-paper--wide" style="max-width:860px">
+      <button class="modal-close" id="storyEditorClose">✕</button>
+      <div class="sed-header">
+        <div class="mstage-kicker">STORYTELLER EDITOR</div>
+        <h2 class="mstage-title" id="sedTitle">새 스토리 작성</h2>
+      </div>
+      <div class="sed-form">
+        <input type="hidden" id="sedId">
+        <div class="mform-row">
+          <div class="mform-group" style="flex:2">
+            <label class="mform-label">스토리 제목 *</label>
+            <input class="mform-input" id="sedStoryTitle" type="text" placeholder="독자를 멈추게 하는 한 줄">
+          </div>
+          <div class="mform-group" style="flex:1">
+            <label class="mform-label">형식</label>
+            <select class="mform-input mform-select" id="sedFormat">
+              <option value="essay">에세이</option>
+              <option value="article">아티클</option>
+              <option value="sns">SNS 포스팅</option>
+            </select>
+          </div>
+        </div>
+        <div class="mform-group">
+          <label class="mform-label">리드 문장 (미리보기용 발췌) *</label>
+          <textarea class="mform-textarea" id="sedExcerpt" rows="2" placeholder="독자가 읽고 싶어질 한 두 문장"></textarea>
+        </div>
+        <div class="mform-group">
+          <label class="mform-label">본문 *</label>
+          <textarea class="mform-textarea" id="sedBody" rows="12" style="min-height:240px" placeholder="결론 → 근거 → 고객 상황 → 가치 변화 구조로 작성하세요.&#10;&#10;문단 구분은 빈 줄로 합니다."></textarea>
+        </div>
+        <div class="mform-row">
+          <div class="mform-group" style="flex:1">
+            <label class="mform-label">작성자 (의뢰자 이름·역할)</label>
+            <input class="mform-input" id="sedAuthor" type="text" placeholder="예: 이수진 — 1인 제조업 컨설턴트">
+          </div>
+          <div class="mform-group" style="flex:1">
+            <label class="mform-label">파일럿 결과 한 줄</label>
+            <input class="mform-input" id="sedOutcome" type="text" placeholder="예: 파일럿 완료 후 연간 계약 체결">
+          </div>
+        </div>
+        <div class="mform-row">
+          <div class="mform-group" style="flex:1">
+            <label class="mform-label">연결 파일럿 ID</label>
+            <input class="mform-input" id="sedPilotRef" type="text" placeholder="예: p001">
+          </div>
+          <div class="mform-group" style="flex:1">
+            <label class="mform-label">게재 상태</label>
+            <select class="mform-input mform-select" id="sedStatus">
+              <option value="draft">초안 (미게재)</option>
+              <option value="published">게재</option>
+            </select>
+          </div>
+        </div>
+        <div class="sed-actions">
+          <button class="btn-launch" id="sedSaveBtn">저장 & 게재 →</button>
+          <button class="btn-text-secondary" id="sedCancelBtn">취소</button>
+          <span class="sed-save-status" id="sedSaveStatus"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ DRAFT REVIEW MODAL ══ -->
+  <div class="modal-overlay" id="draftReviewModal" role="dialog" aria-modal="true">
+    <div class="modal-paper modal-paper--wide" style="max-width:760px">
+      <button class="modal-close" id="draftReviewClose">✕</button>
+      <div class="mstage-kicker">DRAFT REVIEW</div>
+      <h2 class="mstage-title" id="drTitle">고객 초안 검토</h2>
+      <div id="drContent"></div>
+      <div class="dr-actions">
+        <button class="btn-launch btn-launch--sm" id="drToStoryBtn">이 초안으로 스토리 작성 →</button>
+        <button class="btn-text-secondary" id="drStatusBtn">상태 변경</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/pe-data.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

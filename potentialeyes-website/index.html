@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>potential.eyes — 신사업의 가능성을 시장이 증명하게 하라</title>
+  <meta name="description" content="새로운 서비스·솔루션의 잠재고객 반응을 수집하고, 레퍼런스를 확보하고, 시장에서 검증된 파일럿을 설계·운영하는 가능성 스토리 발전소.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@300;400;500&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/editorial.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='26' font-size='26'>◎</text></svg>">
+  <link rel="stylesheet" href="css/admin-bar.css">
+</head>
+<body>
+
+  <!-- ══════════════════════════════
+       NAV
+  ══════════════════════════════ -->
+  <nav class="nav" id="mainNav">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <img src="images/logo.png" alt="potential.eyes" class="nav-logo-img">
+      </a>
+      <ul class="nav-links">
+        <li><a href="#section-how" class="nav-link">How it Works</a></li>
+        <li><a href="#section-story" class="nav-link">Stories</a></li>
+        <li><a href="#section-pilot" class="nav-link">Pilots</a></li>
+        <li><a href="membership.html" class="nav-link nav-membership">Membership</a></li>
+        <li><a href="#section-cta" class="nav-link nav-enter">파일럿 시작하기 →</a></li>
+      </ul>
+      <button class="nav-hamburger" id="navHamburger" aria-label="메뉴 열기">
+        <span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-mobile-menu" id="navMobileMenu">
+      <a href="#section-how">How it Works</a>
+      <a href="#section-story">Stories</a>
+      <a href="#section-pilot">Pilots</a>
+      <a href="membership.html">Membership</a>
+      <a href="#section-cta">파일럿 시작하기</a>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════════════
+       §1 HERO
+  ══════════════════════════════ -->
+  <section class="section sec-hero" id="section-hero">
+    <div class="hero-bg-grain"></div>
+    <div class="hero-inner">
+
+      <div class="hero-eyebrow reveal-item">
+        <span class="stamp stamp--outline">SIGNAL ARCHIVE</span>
+        <span class="hero-date" id="heroDate"></span>
+      </div>
+
+      <h1 class="hero-headline reveal-item">
+        당신의 신사업,<br>
+        시장이 직접<br>
+        <span class="hl-underline">증명하게 하라.</span>
+      </h1>
+
+      <div class="hero-body reveal-item">
+        <div class="hero-body-left">
+          <p class="hero-sub">
+            아이디어는 있는데 반응을 모른다.<br>
+            검증 없이 출시하기엔 리스크가 너무 크다.<br>
+            potential.eyes는 당신의 신사업 가능성을<br>
+            <strong>스토리로 만들고, 파일럿으로 검증하고,<br>레퍼런스로 전환</strong>합니다.
+          </p>
+          <div class="hero-value-pills">
+            <span class="value-pill">잠재고객 반응 수집</span>
+            <span class="value-pill">검증 데이터 확보</span>
+            <span class="value-pill">레퍼런스 PR화</span>
+          </div>
+        </div>
+        <div class="hero-body-right">
+          <div class="hero-input-card">
+            <div class="hic-label">◎ 당신의 신사업 가능성을 한 줄로</div>
+            <textarea
+              id="heroInput"
+              class="hero-textarea"
+              placeholder="예: 소규모 제조업체가 복잡한 ERP 없이도 생산 효율을 30% 높이도록 돕고 싶다"
+              rows="3"
+            ></textarea>
+            <button class="btn-launch" id="heroBtn">
+              파일럿 설계 시작하기 <span>→</span>
+            </button>
+            <div class="hic-footer">
+              <span>✓ 랜딩페이지 무료 제공</span>
+              <span>✓ 잠재고객 모집 지원</span>
+              <span>✓ 피드백 리포트 제공</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-indicator reveal-item">
+        <span class="scroll-line"></span>
+        <span class="scroll-word">scroll</span>
+      </div>
+    </div>
+    <div class="hero-rule-bar">
+      <span>Vol. 1 — 2025</span>
+      <span>신사업 가능성 검증 플랫폼</span>
+      <span>potential.eyes</span>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       §2 PROBLEM (공감)
+  ══════════════════════════════ -->
+  <section class="section sec-problem" id="section-problem">
+    <div class="container">
+      <div class="prob-inner reveal-item">
+        <div class="prob-kicker">
+          <span class="stamp stamp--dark">SIGNAL #001</span>
+        </div>
+        <blockquote class="prob-quote">
+          "분명 좋은 서비스인데—<br>아무도 먼저 써보려 하지 않는다."
+        </blockquote>
+        <div class="prob-grid">
+          <div class="prob-card">
+            <div class="pc-num">01</div>
+            <h3>검증 없이 출시하면<br>리스크만 남는다</h3>
+            <p>수개월의 개발과 수천만 원의 비용. 그런데 출시 후 시장은 침묵합니다. 가설이 맞는지 틀린지조차 모른 채 피벗을 반복합니다.</p>
+          </div>
+          <div class="prob-card">
+            <div class="pc-num">02</div>
+            <h3>잠재고객의 진짜 반응을<br>얻을 방법이 없다</h3>
+            <p>설문은 거짓말을 합니다. 인터뷰는 눈치를 봅니다. 실제 서비스를 경험하고 솔직하게 반응하는 고객이 필요합니다.</p>
+          </div>
+          <div class="prob-card">
+            <div class="pc-num">03</div>
+            <h3>레퍼런스 없이<br>영업은 불가능하다</h3>
+            <p>"먼저 쓴 곳이 있나요?" 이 한 마디에 막힙니다. 첫 레퍼런스를 만들기 위해 또 다른 돈이 필요합니다.</p>
+          </div>
+        </div>
+        <div class="prob-tagline reveal-item">
+          <span class="silence-wave-mini" id="silenceWave"></span>
+          <em>가능성이 침묵 속에 묻히는 시간</em>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       §3 HOW IT WORKS (3단계 플로우)
+  ══════════════════════════════ -->
+  <section class="section sec-how" id="section-how">
+    <div class="container">
+
+      <div class="how-header reveal-item">
+        <span class="stamp stamp--outline">HOW IT WORKS</span>
+        <h2 class="how-title">
+          세 단계로<br>신사업을 <em>시장에 던집니다</em>
+        </h2>
+        <p class="how-sub">아이디어부터 검증된 레퍼런스까지. potential.eyes가 함께합니다.</p>
+      </div>
+
+      <div class="how-steps">
+
+        <!-- Step 1 -->
+        <div class="how-step reveal-item">
+          <div class="hs-marker">
+            <div class="hs-num">01</div>
+            <div class="hs-vline"></div>
+          </div>
+          <div class="hs-content">
+            <div class="hs-tag">NAMING YOUR POSSIBILITY</div>
+            <h3 class="hs-title">가능성에 이름 붙이기</h3>
+            <p class="hs-desc">당신의 신사업이 가진 가능성을 언어로 정의합니다. 경험에서 나온 확신, 타이밍의 근거, 신뢰할 수 있는 데이터까지—가능성의 이름을 함께 만듭니다.</p>
+            <div class="hs-details">
+              <div class="hsd-row">
+                <span class="hsd-icon">◈</span>
+                <span>이 서비스가 가진 가능성에 대한 당신의 경험·확신 (키워드 입력)</span>
+              </div>
+              <div class="hsd-row">
+                <span class="hsd-icon">◈</span>
+                <span>왜 지금인가? 타이밍의 근거</span>
+              </div>
+              <div class="hsd-row">
+                <span class="hsd-icon">◈</span>
+                <span>근거 자료 링크 (기사, 보고서, 리서치)</span>
+              </div>
+              <div class="hsd-row">
+                <span class="hsd-icon">◈</span>
+                <span>자료 업로드 (사업계획서, 뉴스레터, 블로그 등)</span>
+              </div>
+            </div>
+            <div class="hs-output">
+              <span class="hs-output-label">OUTPUT →</span>
+              <strong>가능성 이름 생성 &amp; 선택</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="how-step reveal-item">
+          <div class="hs-marker">
+            <div class="hs-num">02</div>
+            <div class="hs-vline"></div>
+          </div>
+          <div class="hs-content">
+            <div class="hs-tag">STORY GENERATION</div>
+            <h3 class="hs-title">시장에 반응하는 스토리 만들기</h3>
+            <p class="hs-desc">시장조사와 경쟁 분석을 바탕으로 잠재고객의 마음을 움직이는 스토리를 자동 생성합니다. 결론 → 근거 → 고객 상황 → 가치 변화의 구조로.</p>
+            <div class="hs-details">
+              <div class="hsd-row">
+                <span class="hsd-icon">◈</span>
+                <span><strong>결론부터:</strong> 이 서비스가 만드는 변화</span>
+              </div>
+              <div class="hsd-row">
+                <span class="hsd-icon">◈</span>
+                <span><strong>근거:</strong> 시장 데이터·경쟁 분석</span>
+              </div>
+              <div class="hsd-row">
+                <span class="hsd-icon">◈</span>
+                <span><strong>고객 상황:</strong> 누구의 어떤 문제인가</span>
+              </div>
+              <div class="hsd-row">
+                <span class="hsd-icon">◈</span>
+                <span><strong>가치 변화:</strong> 어떤 이득·행동이 생기나</span>
+              </div>
+            </div>
+            <div class="hs-format-chips">
+              <span class="fmt-chip fmt-chip--active">에세이</span>
+              <span class="fmt-chip">아티클</span>
+              <span class="fmt-chip">SNS 포스팅</span>
+            </div>
+            <div class="hs-output">
+              <span class="hs-output-label">OUTPUT →</span>
+              <strong>STORY 섹션에 매거진 스타일로 아카이빙</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="how-step reveal-item">
+          <div class="hs-marker">
+            <div class="hs-num">03</div>
+            <div class="hs-vline last"></div>
+          </div>
+          <div class="hs-content">
+            <div class="hs-tag">PILOT LAUNCH</div>
+            <h3 class="hs-title">파일럿으로 시장에 던지기</h3>
+            <p class="hs-desc">검증할 KPI와 반응 지표를 설계하고, 참여할 고객군을 정의하고, 파일럿 포스터와 신청 페이지까지 자동 생성합니다. 시장이 직접 답하게 합니다.</p>
+            <div class="hs-details">
+              <div class="hsd-row">
+                <span class="hsd-icon">◈</span>
+                <span>유효한 시장 반응 지표 &amp; KPI 도출 → 파일럿 시나리오 아티클 생성</span>
+              </div>
+              <div class="hsd-row">
+                <span class="hsd-icon">◈</span>
+                <span>참여 고객군 설정 + 파일럿 참가신청 페이지 생성</span>
+              </div>
+              <div class="hsd-row">
+                <span class="hsd-icon">◈</span>
+                <span>파일럿 포스터 등록 (일정·장소·참여 안내 포함)</span>
+              </div>
+              <div class="hsd-row">
+                <span class="hsd-icon">◈</span>
+                <span>피드백 수집 → 분석 리포트 → 레퍼런스 PR 콘텐츠화</span>
+              </div>
+            </div>
+            <div class="hs-output">
+              <span class="hs-output-label">OUTPUT →</span>
+              <strong>PILOT ARCHIVE에 등록 + 바이럴 배포</strong>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="how-cta-inline reveal-item">
+        <button class="btn-launch btn-launch--sm" id="howCtaBtn">내 신사업 파일럿 설계하기 →</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       §4 VALUE (고객 가치)
+  ══════════════════════════════ -->
+  <section class="section sec-value" id="section-value">
+    <div class="container">
+      <div class="value-header reveal-item">
+        <span class="stamp stamp--dark">CLIENT VALUE</span>
+        <h2 class="value-title">파일럿 한 번으로<br><em>다섯 가지를 동시에 얻습니다</em></h2>
+      </div>
+      <div class="value-grid">
+        <div class="value-card reveal-item">
+          <div class="vc-index">V — 01</div>
+          <h3>잠재고객의<br>진짜 반응 수집</h3>
+          <p>설문이 아닌 실제 서비스 경험에서 나오는 솔직한 반응. 수용 여부, 개선점, 지불 의향까지 수집합니다.</p>
+          <div class="vc-tag">REACTION DATA</div>
+        </div>
+        <div class="value-card reveal-item">
+          <div class="vc-index">V — 02</div>
+          <h3>검증 데이터로<br>서비스 고도화</h3>
+          <p>파일럿에서 수집된 피드백이 분석 리포트가 됩니다. 유료화 전 서비스와 솔루션을 개선하는 근거가 됩니다.</p>
+          <div class="vc-tag">INSIGHT REPORT</div>
+        </div>
+        <div class="value-card reveal-item">
+          <div class="vc-index">V — 03</div>
+          <h3>레퍼런스 확보 +<br>PR 콘텐츠화</h3>
+          <p>"먼저 쓴 곳이 있나요?"에 자신 있게 답할 수 있습니다. 파일럿 결과가 곧 레퍼런스이자 마케팅 콘텐츠입니다.</p>
+          <div class="vc-tag">REFERENCE ASSET</div>
+        </div>
+        <div class="value-card reveal-item">
+          <div class="vc-index">V — 04</div>
+          <h3>유경험 고객의<br>바이럴 확산</h3>
+          <p>파일럿 참여자의 경험이 자연스럽게 퍼집니다. 강요된 마케팅이 아닌 진짜 경험에서 나오는 입소문입니다.</p>
+          <div class="vc-tag">VIRAL SPREAD</div>
+        </div>
+        <div class="value-card reveal-item">
+          <div class="vc-index">V — 05</div>
+          <h3>잠재고객의<br>수용 여부 판단</h3>
+          <p>고객도 얻습니다. 무료 서비스 경험을 통해 수용 여부를 스스로 결정한 고객은 훨씬 강한 전환율을 보입니다.</p>
+          <div class="vc-tag">CONVERSION SIGNAL</div>
+        </div>
+        <div class="value-card value-card--dark reveal-item">
+          <div class="vc-index">FREE</div>
+          <h3>랜딩페이지·파일럿 설계<br>무료 제공</h3>
+          <p>테스트베드용 랜딩페이지와 파일럿 설계를 무료로 제공합니다. 비용 걱정 없이 시장 검증을 시작하세요.</p>
+          <div class="vc-tag">NO COST START</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       §5 STORY (매거진 스타일)
+  ══════════════════════════════ -->
+  <section class="section sec-story" id="section-story">
+    <div class="container">
+      <div class="story-header reveal-item">
+        <span class="stamp stamp--outline">STORIES</span>
+        <h2 class="story-title">파일럿에서 태어난<br><em>가능성 스토리들</em></h2>
+        <p class="story-sub">실제 의뢰자의 신사업이 스토리가 되고, 시장의 반응을 얻은 기록입니다.</p>
+      </div>
+
+      <!-- Story Format Tabs -->
+      <div class="story-tabs reveal-item" id="storyTabs">
+        <button class="story-tab story-tab--active" data-fmt="all">전체</button>
+        <button class="story-tab" data-fmt="essay">에세이</button>
+        <button class="story-tab" data-fmt="article">아티클</button>
+        <button class="story-tab" data-fmt="sns">SNS 포스팅</button>
+      </div>
+
+      <!-- Story Grid (Magazine Layout) -->
+      <div class="story-grid" id="storyGrid">
+        <!-- JS-rendered -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       §6 PILOT ARCHIVE (책장)
+  ══════════════════════════════ -->
+  <section class="section sec-pilot" id="section-pilot">
+    <div class="container">
+
+      <div class="pilot-header reveal-item">
+        <span class="stamp stamp--dark">PILOT ARCHIVE</span>
+        <h2 class="pilot-title">
+          지금 이 순간에도<br>
+          <em>파일럿이 시장을 두드리고 있습니다</em>
+        </h2>
+        <p class="pilot-sub">각각의 파일럿은 한 권의 책입니다. 가능성이 언어가 되고, 시장이 페이지를 넘기기 시작합니다.</p>
+      </div>
+
+      <!-- Category Filter -->
+      <div class="pilot-filters reveal-item" id="pilotFilters">
+        <button class="filter-tag filter-tag--active" data-filter="all">전체</button>
+        <button class="filter-tag" data-filter="tech">기술·제품</button>
+        <button class="filter-tag" data-filter="social">사회·임팩트</button>
+        <button class="filter-tag" data-filter="creative">크리에이티브</button>
+        <button class="filter-tag" data-filter="business">비즈니스</button>
+      </div>
+
+      <!-- Bookshelf Grid -->
+      <div class="bookshelf" id="pilotGrid">
+        <!-- JS-rendered book covers -->
+      </div>
+
+      <div class="pilot-more reveal-item">
+        <button class="btn-text-cta" id="pilotMoreBtn">더 많은 파일럿 보기 →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       §7 ARCHIVE / STATS + TESTIMONIALS
+  ══════════════════════════════ -->
+  <section class="section sec-archive" id="section-archive">
+    <div class="container">
+      <div class="archive-header reveal-item">
+        <span class="stamp stamp--outline">REACTION ARCHIVE</span>
+        <h2 class="archive-title">
+          가능성은 혼자 있을 때가 아니라,<br>
+          <em>누군가 반응할 때 현실이 됩니다.</em>
+        </h2>
+      </div>
+
+      <div class="stats-board reveal-item">
+        <div class="stat-cell">
+          <div class="stat-num" data-target="128">0</div>
+          <div class="stat-label">파일럿 스토리</div>
+          <div class="stat-sub">등록된 신사업 가능성</div>
+        </div>
+        <div class="stat-cell">
+          <div class="stat-num" data-target="1847">0</div>
+          <div class="stat-label">누적 시장 반응</div>
+          <div class="stat-sub">관심·피드백·협업·거래</div>
+        </div>
+        <div class="stat-cell">
+          <div class="stat-num" data-target="73">0</div>
+          <div class="stat-label">레퍼런스 확보</div>
+          <div class="stat-sub">계약·협업·파일럿 완료</div>
+        </div>
+        <div class="stat-cell">
+          <div class="stat-num" data-target="94">0</div>
+          <div class="stat-label">% 피드백 보유</div>
+          <div class="stat-sub">파일럿당 최소 1건 이상</div>
+        </div>
+      </div>
+
+      <div class="testimonials-wrap reveal-item">
+        <div class="test-label">
+          <span class="stamp stamp--outline">VERIFIED VOICES</span>
+        </div>
+        <div class="testimonials-grid" id="testimonialsGrid"></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       §8 FINAL CTA
+  ══════════════════════════════ -->
+  <section class="section sec-cta" id="section-cta">
+    <div class="cta-grain"></div>
+    <div class="cta-inner">
+      <div class="cta-content reveal-item">
+        <span class="stamp stamp--light">ENTER</span>
+        <h2 class="cta-title">
+          지금 이 신사업,<br>
+          시장에게<br>
+          <em>물어볼 용기만 있으면 됩니다.</em>
+        </h2>
+        <p class="cta-body">
+          완벽한 서비스를 만든 다음이 아닙니다.<br>
+          지금 이 가능성을 파일럿으로 던지는 것이 먼저입니다.<br>
+          <strong>반응이 곧 방향입니다.</strong>
+        </p>
+        <div class="cta-input-wrap">
+          <textarea
+            id="ctaInput"
+            class="cta-textarea"
+            placeholder="당신의 신사업 가능성을 한 줄로 써보세요…"
+            rows="2"
+          ></textarea>
+          <button class="btn-cta-main" id="ctaBtn">파일럿 설계 시작하기</button>
+        </div>
+        <p class="cta-promise">
+          랜딩페이지 무료 제공 · 잠재고객 모집 지원 · 피드백 리포트 제공
+        </p>
+        <p class="cta-tagline">
+          "가능성에 반응하는 사람들"<br>
+          <small>당신의 신사업이 시장에서 반응하는 가능성 스토리 발전소</small>
+        </p>
+      </div>
+      <div class="cta-footer-bar">
+        <span>potential.eyes</span>
+        <span class="sep">◎</span>
+        <span>Vol. 1 — 2025</span>
+        <span class="sep">◎</span>
+        <span>All possibilities recorded.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       FOOTER
+  ══════════════════════════════ -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="images/logo.png" alt="potential.eyes" class="footer-logo">
+          <p class="footer-tagline">가능성에 반응하는 사람들<br>신사업 가능성 검증 플랫폼</p>
+        </div>
+        <div class="footer-nav-group">
+          <div class="footer-nav-col">
+            <div class="footer-nav-title">Platform</div>
+            <a href="#section-how">How it Works</a>
+            <a href="#section-story">Stories</a>
+            <a href="#section-pilot">Pilot Archive</a>
+            <a href="#section-archive">Reaction Archive</a>
+          </div>
+          <div class="footer-nav-col">
+            <div class="footer-nav-title">Community</div>
+            <a href="membership.html">Membership (가반사)</a>
+            <a href="membership.html#benefits">멤버십 혜택</a>
+            <a href="membership.html#join">멤버십 가입</a>
+          </div>
+          <div class="footer-nav-col">
+            <div class="footer-nav-title">For Clients</div>
+            <a href="#section-cta">파일럿 설계 시작</a>
+            <a href="#section-value">고객 가치</a>
+            <a href="admin.html">스토리텔러 어드민</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-legal">
+          <span>© 2025 potential.eyes. All rights reserved.</span>
+          <a href="#">개인정보처리방침</a>
+          <a href="#">이용약관</a>
+        </div>
+        <div class="footer-contact">
+          <span>contact@potentialeyes.com</span>
+          <span class="sep">·</span>
+          <span>www.potentialeyes.com</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ══════════════════════════════
+       PILOT DESIGN MODAL (3-step)
+  ══════════════════════════════ -->
+  <div class="modal-overlay" id="inputModal" role="dialog" aria-modal="true" aria-label="파일럿 설계">
+    <div class="modal-paper" id="modalPaper">
+      <button class="modal-close" id="modalClose" aria-label="닫기">✕</button>
+
+      <div class="modal-progress">
+        <div class="mprog-bar"><div class="mprog-fill" id="modalProgFill"></div></div>
+        <span class="mprog-label" id="modalProgLabel">1단계 / 3단계</span>
+      </div>
+
+      <div id="modalSteps">
+
+        <!-- ── STAGE 1: 가능성 이름 붙이기 ── -->
+        <div class="mstage" id="stage1">
+          <div class="mstage-kicker">STAGE 01 — NAMING YOUR POSSIBILITY</div>
+          <h2 class="mstage-title">가능성에<br>이름을 붙입니다</h2>
+          <p class="mstage-hint">당신이 가진 확신을 언어로 만드는 첫 번째 단계입니다.</p>
+
+          <div class="mform-group">
+            <label class="mform-label">이 서비스·솔루션의 가능성에 대한 당신의 확신 *</label>
+            <textarea id="s1Possibility" class="mform-textarea" placeholder="어떤 경험이나 직관에서 이 가능성을 확신하게 됐나요?" rows="3"></textarea>
+          </div>
+          <div class="mform-group">
+            <label class="mform-label">왜 지금인가? 타이밍의 근거</label>
+            <textarea id="s1Timing" class="mform-textarea" placeholder="지금이 적절한 시점인 이유를 써주세요. 시장 변화, 기술 성숙도, 규제 변화 등" rows="2"></textarea>
+          </div>
+          <div class="mform-row">
+            <div class="mform-group" style="flex:1">
+              <label class="mform-label">근거 자료 링크</label>
+              <input id="s1Link" class="mform-input" type="url" placeholder="https://… (기사, 보고서 등)">
+            </div>
+            <div class="mform-group" style="flex:1">
+              <label class="mform-label">도메인 영역</label>
+              <select id="s1Domain" class="mform-input mform-select">
+                <option value="">선택하세요</option>
+                <option value="tech">기술·제품</option>
+                <option value="social">사회·임팩트</option>
+                <option value="creative">크리에이티브</option>
+                <option value="business">비즈니스·서비스</option>
+                <option value="edu">교육·학습</option>
+                <option value="health">헬스·웰빙</option>
+              </select>
+            </div>
+          </div>
+          <div class="mform-row">
+            <div class="mform-group" style="flex:1">
+              <label class="mform-label">LinkedIn 프로필 URL</label>
+              <input id="s1LinkedIn" class="mform-input" type="url" placeholder="https://linkedin.com/in/yourname">
+            </div>
+            <div class="mform-group" style="flex:1">
+              <label class="mform-label">Instagram / 기타 SNS</label>
+              <input id="s1SNS" class="mform-input" type="url" placeholder="https://instagram.com/yourhandle">
+            </div>
+          </div>
+          <div class="mform-upload-hint">
+            <span class="hsd-icon">◈</span>
+            <span>입력하신 내용은 초안으로 저장됩니다. potential.eyes 스토리텔러가 검토 후 공식 스토리를 작성하여 아카이브에 게재합니다.</span>
+          </div>
+
+          <!-- 가능성 이름 생성 결과 -->
+          <div class="name-gen-wrap" id="nameGenWrap" style="display:none">
+            <div class="name-gen-label">◎ 추천 가능성 이름</div>
+            <div class="name-chips" id="nameChips"></div>
+            <div class="name-selected" id="nameSelected"></div>
+          </div>
+          <button class="btn-gen" id="genNameBtn">가능성 이름 생성하기 ✦</button>
+        </div>
+
+        <!-- ── STAGE 2: 스토리 만들기 ── -->
+        <div class="mstage" id="stage2" style="display:none">
+          <div class="mstage-kicker">STAGE 02 — STORY GENERATION</div>
+          <h2 class="mstage-title">시장에 반응하는<br>스토리를 만듭니다</h2>
+          <p class="mstage-hint">자동으로 생성된 스토리를 확인하고, 원하는 형식을 선택하세요.</p>
+
+          <div class="story-format-select">
+            <button class="sfmt-btn sfmt-btn--active" data-fmt="essay">에세이</button>
+            <button class="sfmt-btn" data-fmt="article">아티클</button>
+            <button class="sfmt-btn" data-fmt="sns">SNS 포스팅</button>
+          </div>
+
+          <div class="story-preview-wrap" id="storyPreview">
+            <div class="story-loading" id="storyLoading">
+              <div class="loading-dot"></div>
+              <span>시장 반응형 스토리를 생성하는 중…</span>
+            </div>
+            <div class="story-preview-content" id="storyPreviewContent" style="display:none">
+              <div class="spc-label">◎ 생성된 스토리 초안</div>
+              <div class="spc-body" id="storyBody"></div>
+              <div class="spc-scores" id="storyScores"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── STAGE 3: 파일럿 설계 ── -->
+        <div class="mstage" id="stage3" style="display:none">
+          <div class="mstage-kicker">STAGE 03 — PILOT DESIGN</div>
+          <h2 class="mstage-title">파일럿을 설계하고<br>시장에 던집니다</h2>
+          <p class="mstage-hint">검증할 KPI를 정하고, 참여 고객군을 설정합니다.</p>
+
+          <div class="mform-group">
+            <label class="mform-label">파일럿으로 검증하고 싶은 가장 중요한 가설 *</label>
+            <textarea id="s3Hypothesis" class="mform-textarea" placeholder="예: 소규모 제조업체 담당자가 우리 솔루션을 1회 사용 후 재사용 의향이 60% 이상일 것이다" rows="2"></textarea>
+          </div>
+
+          <div class="mform-group">
+            <label class="mform-label">파일럿 목표 고객군 *</label>
+            <div class="target-chips" id="targetChips">
+              <button class="chip" data-val="smb">중소기업·스타트업</button>
+              <button class="chip" data-val="corp">대기업·공공기관</button>
+              <button class="chip" data-val="individual">개인·프리랜서</button>
+              <button class="chip" data-val="creative">크리에이터·아티스트</button>
+              <button class="chip" data-val="professional">전문직·컨설턴트</button>
+            </div>
+          </div>
+
+          <div class="mform-row">
+            <div class="mform-group" style="flex:1">
+              <label class="mform-label">파일럿 희망 기간</label>
+              <select id="s3Duration" class="mform-input mform-select">
+                <option value="">선택하세요</option>
+                <option value="2w">2주</option>
+                <option value="1m">1개월</option>
+                <option value="2m">2개월</option>
+                <option value="3m">3개월</option>
+              </select>
+            </div>
+            <div class="mform-group" style="flex:1">
+              <label class="mform-label">파일럿 형태</label>
+              <select id="s3Format" class="mform-input mform-select">
+                <option value="">선택하세요</option>
+                <option value="online">온라인</option>
+                <option value="offline">오프라인</option>
+                <option value="hybrid">하이브리드</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="mform-group">
+            <label class="mform-label">원하는 반응 지표 (복수 선택)</label>
+            <div class="kpi-chips" id="kpiChips">
+              <button class="chip" data-val="nps">NPS (추천 의향)</button>
+              <button class="chip" data-val="reuse">재사용 의향</button>
+              <button class="chip" data-val="pay">지불 의향</button>
+              <button class="chip" data-val="viral">공유·추천</button>
+              <button class="chip" data-val="feedback">개선 피드백</button>
+            </div>
+          </div>
+
+          <!-- 파일럿 포스터 미리보기 -->
+          <div class="pilot-poster-preview" id="pilotPosterPreview" style="display:none">
+            <div class="ppp-label">◎ 파일럿 포스터 초안</div>
+            <div class="ppp-content" id="pppContent"></div>
+          </div>
+          <button class="btn-gen" id="genPilotBtn">파일럿 시나리오 &amp; 포스터 생성하기 ✦</button>
+        </div>
+
+        <!-- ── COMPLETE ── -->
+        <div class="mstage" id="stageComplete" style="display:none">
+          <div class="mstage-kicker">COMPLETE — PILOT REGISTERED</div>
+          <div class="complete-icon">◎</div>
+          <h2 class="mstage-title">파일럿이<br>아카이브에 등록됩니다</h2>
+          <p class="mstage-hint">potential.eyes 팀이 파일럿 운영을 함께합니다. 잠재고객 모집부터 피드백 분석 리포트까지.</p>
+          <div class="complete-checklist">
+            <div class="cc-row"><span>✓</span> 가능성 스토리 STORY 섹션 매거진 게재</div>
+            <div class="cc-row"><span>✓</span> 파일럿 랜딩페이지 생성 (무료)</div>
+            <div class="cc-row"><span>✓</span> 잠재고객 모집 시작</div>
+            <div class="cc-row"><span>✓</span> 피드백 수집 및 분석 리포트 제공</div>
+            <div class="cc-row"><span>✓</span> 레퍼런스 PR 콘텐츠화 &amp; 배포</div>
+          </div>
+          <button class="btn-launch" id="completeCloseBtn">확인, 아카이브에서 확인하기 →</button>
+        </div>
+
+      </div><!-- /modalSteps -->
+
+      <div class="modal-nav" id="modalNav">
+        <button class="mnav-btn" id="modalPrev" style="visibility:hidden">← 이전</button>
+        <button class="mnav-btn mnav-btn--primary" id="modalNext">다음 단계 →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════
+       PILOT DETAIL MODAL
+  ══════════════════════════════ -->
+  <div class="modal-overlay" id="pilotModal" role="dialog" aria-modal="true">
+    <div class="modal-paper modal-paper--wide">
+      <button class="modal-close" id="pilotModalClose" aria-label="닫기">✕</button>
+      <div id="pilotModalContent"></div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════
+       STORY DETAIL MODAL
+  ══════════════════════════════ -->
+  <div class="modal-overlay" id="storyModal" role="dialog" aria-modal="true">
+    <div class="modal-paper modal-paper--wide">
+      <button class="modal-close" id="storyModalClose" aria-label="닫기">✕</button>
+      <div id="storyModalContent"></div>
+    </div>
+  </div>
+
+  <script src="js/pe-data.js"></script>
+  <script src="js/pe-app.js"></script>
+</body>
+</html>
